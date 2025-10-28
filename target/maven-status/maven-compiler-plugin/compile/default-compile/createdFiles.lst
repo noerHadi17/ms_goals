@@ -36,12 +36,14 @@ com\wms\goals\utility\EntityNames$MProducts.class
 com\wms\goals\repository\GoalRepository.class
 com\wms\goals\entity\MGoal.class
 com\wms\goals\utility\EntityNames$Portfolios.class
+com\wms\goals\config\GatewayHeaderFilter.class
 com\wms\goals\utility\EntityNames$MstCustomer.class
 com\wms\goals\dto\response\GoalTrackingItem$GoalTrackingItemBuilder.class
 com\wms\goals\entity\MGoal$MGoalBuilder.class
 com\wms\goals\i18n\I18nMessageCollection.class
 com\wms\goals\repository\MProductTypeRepository.class
 com\wms\goals\utility\EntityNames.class
+com\wms\goals\config\SecurityConfig.class
 com\wms\goals\entity\Portfolio.class
 com\wms\goals\controller\GoalController.class
 com\wms\goals\service\interfacing\OtherGoalService.class

@@ -10,7 +10,7 @@ import lombok.Data;
 import java.math.BigDecimal;
 
 @Data
-public class EditRetirementGoalRequest {
+public class    EditRetirementGoalRequest {
     @JsonProperty("targetAge")
     @NotNull @Min(1) @Max(80) private Integer targetAge;
     @JsonProperty("hopeLife")

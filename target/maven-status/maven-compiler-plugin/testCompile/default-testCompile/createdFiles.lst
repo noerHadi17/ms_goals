@@ -1,1 +1,16 @@
+com\wms\goals\entity\MstRiskProfileRefTest.class
+com\wms\goals\repository\NavBalanceRepositoryTest.class
+com\wms\goals\repository\PortfolioRepositoryTest.class
+com\wms\goals\service\common\GoalCommonTest.class
+com\wms\goals\entity\PortfolioTest.class
+com\wms\goals\service\implementation\FinanceFormulaServiceImplTest.class
+com\wms\goals\repository\MProductRepositoryTest.class
 com\wms\goals\GoalsApplicationTests.class
+com\wms\goals\entity\MstCustomerRefTest.class
+com\wms\goals\controller\GoalControllerTest.class
+com\wms\goals\repository\GoalRepositoryTest.class
+com\wms\goals\entity\MProductTest.class
+com\wms\goals\entity\MGoalTest.class
+com\wms\goals\entity\MProductTypeTest.class
+com\wms\goals\service\implementation\GoalQueryServiceImplTest.class
+com\wms\goals\entity\NavBalanceTest.class
